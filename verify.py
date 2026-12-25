@@ -15,7 +15,7 @@ Replays from scratch (zero trust in the C++ GMP generator):
      reproducing Cohen-te Riele's exact 21 representatives <= 200 and 64 <= 1000,
      plus exact OEIS A007497 (seed 2) and A051572 (seed 5) prefixes.
   5. Exact verification of the 11-digit prime factor 16148168401 dividing the 115-digit
-     y_420 cofactor C from the EPAD working report, leaving a proved-composite 104-digit cofactor.
+     y_420 cofactor C from the EPAD working report, leaving a proved-composite 105-digit cofactor.
   6. Direction-aware --self-test with positive control (CONTROL_OK, exit 0) and three
      planted-fault negative controls (VIOLATION:, exit 10).
 """
